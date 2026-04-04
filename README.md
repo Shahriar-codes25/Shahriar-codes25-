@@ -24,8 +24,13 @@ I am a passionate and results-driven Developer from Dinajpur, Bangladesh. With a
 ### 📊 GitHub Stats (আমার কাজের পরিসংখ্যান)
 
 <p align="left">
-  <img src="https://github-readme-stats.vercel.app/api?username=Shahriar-codes25&show_icons=true&theme=radical" alt="Shahriar's Stats" height="150" />
+  <img src="https://github-readme-stats.vercel.app/api?username=Shahriar-codes25&show_icons=true&theme=radical&rank_icon=github" alt="Shahriar's Stats" height="150" />
+  
   <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Shahriar-codes25&layout=compact&theme=radical" alt="Top Languages" height="150" />
+</p>
+
+<p align="left">
+  <img src="https://komarev.com/ghpvc/?username=Shahriar-codes25&label=Profile%20Views&color=007acc&style=flat" alt="Profile Views" />
 </p>
 
 ---
