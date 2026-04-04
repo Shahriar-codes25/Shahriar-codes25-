@@ -1,5 +1,11 @@
 # Hi there, I'm Shahriar! 👋
 
+### 💬 Connect with Me
+[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/shahriar-islam-santo3347377/) 
+[<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />](https://www.facebook.com/mdshahriarislam25/)
+[<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:mdshahriarsanto25@gmail.com)
+
+---
 ### Full Stack Web Developer | Cyber Security & IT Expert | BSc Engineering Student
 
 I am a passionate and results-driven Developer from Dinajpur, Bangladesh. With a strong background in Information and Communication Technology (ICT) and a deep interest in Cyber Security, I bridge the gap between complex hardware systems and modern web technologies.
@@ -32,13 +38,6 @@ I am a passionate and results-driven Developer from Dinajpur, Bangladesh. With a
 <p align="left">
   <img src="https://komarev.com/ghpvc/?username=Shahriar-codes25&label=Profile%20Views&color=007acc&style=flat" alt="Profile Views" />
 </p>
-
----
-
-### 💬 Connect with Me
-[<img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />](https://www.linkedin.com/in/shahriar-islam-santo3347377/) 
-[<img src="https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white" />](https://www.facebook.com/mdshahriarislam25/)
-[<img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" />](mailto:mdshahriarsanto25@gmail.com)
 
 ---
 
